@@ -12,3 +12,10 @@ The method was further developed by Torsten Günther and Graham Coop. The newest
 
 Günther T., Coop G. [Robust identification of local adaptation from allele frequencies.](http://www.genetics.org/content/195/1/205) Genetics. 2013
 
+## Updates ##
+
+Feb 6 2015
+* moved to Bitbucket
+* updated manual
+* minor bugfixes
+* added a bash script which loops through all SNPs in a file
