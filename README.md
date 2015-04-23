@@ -18,6 +18,10 @@ Günther T., Coop G. [Robust identification of local adaptation from allele freq
 
 ## Recent updates ##
 
+Apr 22 2015
+
+* Issue with file name length fixed
+
 Feb 6 2015
 
 * moved to Bitbucket
