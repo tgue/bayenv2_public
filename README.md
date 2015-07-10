@@ -4,7 +4,7 @@
 
 When using bayenv please make sure that you have recently downloaded the program, to avoid old bugs. Please email Torsten (torsten.guenther 'at' ebc.uu.se) for questions or access to the code. 
 
-**Please note that only the Linux 64bit version is updated regularly. The versions for Linux 32bit and MacOS were tested initially but (due to a lack of suitable machines), we do not provide updated executables at the moment. Please ask for the source code to compile it on your machine if you want to make sure that ypur version is up to date.**
+**Please note that only the Linux 64bit version is updated regularly. The versions for Linux 32bit and MacOS were tested initially but (due to a lack of suitable machines), we do not provide updated executables at the moment. Please ask for the source code to compile it on your machine if you want to make sure that your version is up to date.**
 
 ## Description ##
 
