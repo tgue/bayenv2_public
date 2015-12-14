@@ -15,7 +15,7 @@ ENVNUM=$6
 
 split -d -a 10 -l 2 $SNPFILE snp_batch
 
-for f in snp_batch*
+for f in $(ls snp_batch*)
 do
 ./bayenv2 -i $f -e $ENVFILE -m $MATFILE -k $ITNUM -r $RANDOM -p $POPNUM -n $ENVNUM -t
 done
