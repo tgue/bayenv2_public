@@ -13,7 +13,7 @@ ITNUM=$5
 ENVNUM=$6
 
 
-split -d -a 10 -l 2 $SNPFILE snp_batch
+split -a 10 -l 2 $SNPFILE snp_batch
 
 for f in $(ls snp_batch*)
 do
